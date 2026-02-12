@@ -32,9 +32,11 @@ from trouver_extension import trouver_extension
 
 #4 : Trouver un fichier par l'extension :
 
-repertoire = input("Entrez le repertoire (Un point pour le fichier présent sur place, sinon le chemin absolu) : ")
-extension = input("Entrez l'extension (juste le nom de l'extension, sans le point) : ")
+#repertoire = input("Entrez le repertoire (Un point pour le fichier présent sur place, sinon le chemin absolu) : ")
+#extension = input("Entrez l'extension (juste le nom de l'extension, sans le point) : ")
 
-les_fichiers = trouver_extension(repertoire, extension)
+#les_fichiers = trouver_extension(repertoire, extension)
 
-print(f"Fichiers trouvés : {les_fichiers}")
+#print(f"Fichiers trouvés : {les_fichiers}")
+
+#5 : Afficher le contenu d’un repertoire / sous-repertoire :
